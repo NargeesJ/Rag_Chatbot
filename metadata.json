@@ -1,0 +1,7 @@
+{
+  "name": "Bangla RAG Chatbot",
+  "description": "A specialized chatbot for answering questions strictly from provided documents, with voice support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
